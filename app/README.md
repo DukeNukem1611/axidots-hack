@@ -1,6 +1,6 @@
 # FinSim (working title)
 
-An entry for the CDSL Reimagine Ideathon: financial awareness and cyber safety for students, first-time investors and senior citizens. Two entry points:
+Built for Next Byte Hacks V5: financial awareness and cyber safety for students, first-time investors and senior citizens. Two entry points:
 
 - **Scam games** (`/arcade/:gameId`): six standalone, shareable games. They hook people in.
 - **The course** (`/learn`, `/play/...`): a story-driven simulation with simulated money and a virtual phone, covering shares, demat accounts, the CAS, IPOs and investor scams. It teaches in depth.
@@ -80,7 +80,7 @@ Every chapter is open, so learners can jump straight to the one they need. If a 
 
 ## GitHub Pages
 
-The live site is served by GitHub Pages from the `gh-pages` branch, at https://ayediti.github.io/cdsl-ideathon/ (repo **Settings → Pages → Deploy from a branch → `gh-pages` / root**).
+The site is served by GitHub Pages from the `gh-pages` branch (repo **Settings → Pages → Deploy from a branch → `gh-pages` / root**).
 
 To update it:
 

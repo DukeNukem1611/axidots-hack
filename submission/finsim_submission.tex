@@ -1,5 +1,5 @@
-% FinSim -- CDSL Reimagine Ideathon, Screening Round entry
-% Compile with pdfLaTeX on Overleaf. Upload all .png files from this folder next to this file (qr.png is the site's QR code).
+% FinSim -- Next Byte Hacks V5 project write-up
+% Compile with pdfLaTeX on Overleaf. Upload all .png files from this folder next to this file.
 % A missing image is replaced by a labelled placeholder box, so the document compiles either way.
 % Target: exactly 3 full pages. Tune with \figh below: lower it (e.g. 3.4cm) if it spills onto page 4,
 % raise it (e.g. 4.3cm) if page 3 has empty space. Every image is a real screenshot of the FinSim prototype.
@@ -69,8 +69,8 @@
 \twocolumn[{%
 \begin{center}
   {\LARGE\bfseries FinSim: Learn the Market, and the People Trying to Trick You}\\[3pt]
-  {\normalsize Flintech \;$\cdot$\; Aditi Choudhary, Harshil Agarwal\;$\cdot$\; Mentor: Prof. Debashish Chakravarty\;$\cdot$\; IIT Kharagpur}\\[1pt]
-  {\small CDSL Reimagine Ideathon 2027 \;$\cdot$\; Screening Round Submission}
+  {\normalsize Flintech \;$\cdot$\; Aditi Choudhary, Harshil Agarwal\;$\cdot$\; IIT Kharagpur}\\[1pt]
+  {\small Next Byte Hacks V5 \;$\cdot$\; Project Write-up}
 \end{center}
 \vspace{-3pt}
 \colorbox{soft}{\parbox{\dimexpr\textwidth-2\fboxsep}{\small
@@ -94,15 +94,14 @@ and a built-in before/after self-check.}}}
 
 \subsection{The problem: reach, not value}
 \begin{itemize}
-  \item \textbf{Low participation:} only 3.21\,cr of 33.72\,cr households ($\sim$9.5\%) invest in securities, though 63\% know at
-        least one product \cite{ps}.
+  \item \textbf{Low participation:} only $\sim$3.21\,cr households ($\sim$9.5\%) invest in securities, though 63\% know at
+        least one product \cite{survey}.
   \item \textbf{Education does not reach people:} participation in SEBI's investor education programmes remains below 1\%, yet
-        91\% of past participants rate them highly useful \cite{ps}.
-  \item \textbf{Trust is the barrier:} 51\% of non-investors cite trust as a key barrier; $\sim$80\% of households are risk-averse
-        \cite{ps}.
-  \item \textbf{The most exposed are the least prepared:} 18--29 year-olds score lower on financial literacy than older cohorts
-        (NCFE), cyber fraud disproportionately affects seniors and new investors, and 80\% of demat accounts come from Tier II+
-        cities \cite{ps}.
+        91\% of past participants rate them highly useful \cite{survey}.
+  \item \textbf{Trust is the barrier:} 51\% of non-investors cite trust as a key barrier; $\sim$80\% of households put capital
+        preservation ahead of growth, and 79\% of Gen Z households are risk-averse \cite{survey,bs}.
+  \item \textbf{The most exposed are the least prepared:} cyber fraud disproportionately affects seniors and new investors, and
+        women hold only $\sim$19\% of demat accounts \cite{factly}.
 \end{itemize}
 \pitch{\textbf{Our insight.} People do not lack information; they lack \emph{rehearsal}. Nobody reads a circular in the middle
 of a ``police'' video call. FinSim lets people rehearse that moment, and dozens like it, before it happens for real.}
@@ -177,11 +176,10 @@ off-market transfer they never made in their own CAS (Fig.~\ref{fig:phone}).
      {The virtual phone turns verification into a habit.}{fig:phone}
 
 \subsection{How it empowers, includes and builds trust}
-FinSim is built around the four values the problem statement asks for, and every feature maps to at least one of them
-(Table~\ref{tab:values}).
+FinSim is built around four values, and every feature maps to at least one of them (Table~\ref{tab:values}).
 
 \begin{inlinetable}
-\captionof{table}{Alignment with the problem statement's four values.}
+\captionof{table}{The four values behind FinSim.}
 \label{tab:values}
 \begin{tabularx}{\columnwidth}{@{}p{1.5cm}L@{}}
 \toprule
@@ -255,7 +253,7 @@ new code. Static hosting keeps running costs close to zero.
 \end{tabularx}
 \end{inlinetable}
 
-\pitch{\textbf{Why CDSL is the perfect channel.} Every investor already receives a CAS. One line in that email (``Can you spot
+\pitch{\textbf{The natural channel.} Every investor already receives a CAS. One line in that email (``Can you spot
 the scam? Play in 2 minutes'') could put FinSim in front of millions of demat holders at almost no cost.}
 
 % ================================================================================
@@ -294,11 +292,11 @@ domain experts can review content before scale-up.
 \end{itemize}
 
 \begin{inlinetable}
-\captionof{table}{FinSim against the evaluation criteria.}
-\label{tab:criteria}
+\captionof{table}{FinSim at a glance.}
+\label{tab:glance}
 \begin{tabularx}{\columnwidth}{@{}p{1.75cm}L@{}}
 \toprule
-\textbf{Criterion} & \textbf{Evidence in FinSim} \\
+\textbf{Aspect} & \textbf{Evidence in FinSim} \\
 \midrule
 Innovation       & Scam inoculation games + securities simulation in one platform \\
 UX / UI          & One-screen home; two-minute games; teach-then-test chapters \\
@@ -307,7 +305,6 @@ Feasibility      & Working prototype today; static hosting; data-driven content 
 Scalability      & Shareable links; CAS-email and DP distribution; near-zero cost \\
 Accessibility    & English + Hindi, read-aloud, large text; browser-only, no sign-up \\
 Data protection  & No personal data collected; all progress stays on device \\
-Presentation     & Working demo of every feature shown in this paper \\
 \bottomrule
 \end{tabularx}
 \end{inlinetable}
@@ -353,7 +350,7 @@ Confidence in markets    & Self-reported confidence, before/after \\
 \end{tabularx}
 \end{inlinetable}
 
-The result is the investor the problem statement calls for: informed, responsible, confident, and \emph{Atmanirbhar}.
+The result is an investor who is informed, responsible, confident, and \emph{Atmanirbhar}.
 
 \pitch{\textbf{Our goal:} help people make safer financial decisions \emph{before} a scammer gets the chance to make them for
 real. }
@@ -361,25 +358,22 @@ real. }
 % ================================================================================
 \section{Try the Prototype}
 
-The working prototype is live. It needs no sign-up and no install, and it runs in any phone or laptop browser.
+The working prototype needs no sign-up and no install, and it runs in any phone or laptop browser.
 
-\par\smallskip\noindent
-\begin{minipage}[c]{0.63\columnwidth}\raggedright
-\textbf{Website:}\\[1pt]
-\href{https://ayediti.github.io/cdsl-ideathon/}{\textcolor{brand}{\texttt{ayediti.github.io/cdsl-ideathon}}}\\[4pt]
+\textbf{Code and setup:}
+\href{https://github.com/DukeNukem1611/next-byte-hack}{\textcolor{brand}{\texttt{github.com/DukeNukem1611/next-byte-hack}}}\\[4pt]
 \textbf{A 60-second tour:} (1) tap \emph{The Digital Arrest} and play it; (2) switch the site to Hindi with the button at the top;
 (3) read the debrief at the end; (4) open \emph{Self-check} and take the before test.
-\end{minipage}\hfill
-\begin{minipage}[c]{0.33\columnwidth}\centering
-\shot{qr.png}{2.3cm}{2.3cm}\\[1pt]{\scriptsize Scan to open}
-\end{minipage}
-\par\smallskip
 
 % ================================================================================
 \begingroup
 \footnotesize
 \begin{thebibliography}{9}\setlength{\itemsep}{0pt}
-\bibitem{ps} CDSL, \emph{Reimagine Ideathon: Problem Statement}, 2026. \url{https://ideathon.cdslindia.com}
+\bibitem{survey} SEBI, \emph{Investor Survey 2025} (over 90,000 households), 2025.
+  \url{https://www.sebi.gov.in/reports-and-statistics/research/jan-2026/investor-survey-2025-_99170.html}
+\bibitem{bs} Business Standard, ``Indian households, including Gen Z, remain risk-averse: Sebi survey,'' 30 Sep 2025.
+\bibitem{factly} Factly, ``Women hold 39\% of the bank accounts \& 19\% of demat accounts as of March 2024,'' 2024.
+  \url{https://factly.in/data-women-hold-39-of-the-bank-accounts-19-of-demat-accounts-as-of-march-2024}
 \bibitem{roozenbeek} J.~Roozenbeek and S.~van der Linden, ``Fake news game confers psychological resistance against online
   misinformation,'' \emph{Palgrave Communications}, 5, 65, 2019.
 \bibitem{basol} M.~Basol, J.~Roozenbeek and S.~van der Linden, ``Good news about Bad News: Gamified inoculation boosts confidence
