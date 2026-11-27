@@ -4,7 +4,7 @@
 
 FinSim is a free, browser-based platform where students, first-time investors and senior citizens **practise** financial decisions and **rehearse** real scams with simulated money, before it happens for real.
 
-> **Built for:** Next Byte Hacks V5
+> **Built for:** [Axidots Innovation Challenge 2026](https://www.axidots.com/innovation-challenge-2026)
 > **Team Flintech, IIT Kharagpur:** Aditi Choudhary, Harshil Agarwal
 
 ![FinSim home page: the investor course and all six scam games on one screen](submission/home.png)

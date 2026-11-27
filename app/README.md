@@ -1,6 +1,6 @@
 # FinSim (working title)
 
-Built for Next Byte Hacks V5: financial awareness and cyber safety for students, first-time investors and senior citizens. Two entry points:
+Built for the [Axidots Innovation Challenge 2026](https://www.axidots.com/innovation-challenge-2026): financial awareness and cyber safety for students, first-time investors and senior citizens. Two entry points:
 
 - **Scam games** (`/arcade/:gameId`): six standalone, shareable games. They hook people in.
 - **The course** (`/learn`, `/play/...`): a story-driven simulation with simulated money and a virtual phone, covering shares, demat accounts, the CAS, IPOs and investor scams. It teaches in depth.
