@@ -366,7 +366,7 @@ In the GitHub Pages build, routes live after a `#`, for example `…/#/arcade/di
 ## Repository layout
 
 ```
-next-byte-hack/
+axidots-hack/
 ├── README.md                  ← you are here
 ├── app/                       ← the web app
 │   ├── README.md              ← engine and content reference for developers
